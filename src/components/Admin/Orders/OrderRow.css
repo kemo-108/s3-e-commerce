@@ -1,0 +1,180 @@
+.admin-order-row {
+  transition: 0.25s;
+}
+
+.admin-order-row:hover {
+  background: #fafafa;
+}
+
+.admin-order-row td {
+  padding: 22px 1px 22px 16px;
+  vertical-align: middle;
+  white-space: nowrap;
+  border-bottom: 1px solid #f3f4f6;
+}
+
+.admin-order-customer {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.admin-order-customer img,
+.customer-avatar  {
+  width: 46px;
+  height: 46px;
+  min-width: 46px;
+  min-height: 46px;
+  border-radius: 50%;
+}
+
+.admin-order-customer img  {
+  object-fit: cover;
+}
+
+.customer-avatar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #ff4d8d, #ff7ca8);
+  color: #fff;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.admin-order-customer h4  {
+  font-size: 15px;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 3px;
+}
+
+.admin-order-customer span {
+  display: block;
+  font-size: 13px;
+  color: #888;
+}
+
+.admin-order-total {
+  color: #ff4d8d;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.admin-order-date {
+  color: #777;
+  font-size: 14px;
+}
+
+.payment-badge,
+.status-badge,
+.source-badge {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 100px;
+  padding: 8px 15px;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.source-badge.online {
+  background: #eaf1fd;
+  color: #2563eb;
+}
+
+.source-badge.instore {
+  background: #f3ecfd;
+  color: #7c3aed;
+}
+
+.payment-badge.paid {
+  background: #e8f9ef;
+  color: #16a34a;
+}
+
+.payment-badge.pending {
+  background: #fff4df;
+  color: #d97706;
+}
+
+.payment-badge.failed {
+  background: #fdecec;
+  color: #dc2626;
+}
+
+.status-badge.pending {
+  background: #fff4df;
+  color: #d97706;
+}
+
+.status-badge.processing {
+  background: #e9f2ff;
+  color: #2563eb;
+}
+
+.status-badge.delivered {
+  background: #e8f9ef;
+  color: #16a34a;
+}
+
+.status-badge.cancelled {
+  background: #fdecec;
+  color: #dc2626;
+}
+
+.admin-order-actions  {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: nowrap;
+}
+
+.order-action-btn {
+  width: 36px;
+  height: 36px;
+  min-width: 36px;
+  min-height: 36px;
+  border: none;
+  background: transparent;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: 0.25s;
+  font-size: 17px;
+}
+
+.order-view-btn {
+  color: #3b82f6;
+}
+
+.order-view-btn:hover {
+  background: rgba(59,130,246,.12);
+}
+
+.order-print-btn {
+  color: #6b7280;
+}
+
+.order-print-btn:hover {
+  background: rgba(107,114,128,.12);
+}
+
+.order-edit-btn {
+  color: #f59e0b;
+}
+
+.order-edit-btn:hover {
+  background: rgba(245,158,11,.12);
+}
+
+.order-delete-btn {
+  color: #ef4444;
+}
+
+.order-delete-btn:hover {
+  background: rgba(239,68,68,.12);
+}

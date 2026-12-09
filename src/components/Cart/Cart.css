@@ -1,0 +1,277 @@
+.cart {
+    width: 100%;
+    min-height: 100vh;
+}
+.cart .nav-cart {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.cart .cart-products {
+    width: 100%;
+
+}
+.cart-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 30px;
+}
+.cart-table table {
+    width: 100%;
+    border-collapse: collapse;
+}
+.cart-table th {
+    background: #f5f5f5;
+    padding: 20px;
+    text-align: center;
+}
+
+.cart-table td {
+    padding: 20px;
+    text-align: center;
+    border-bottom: 1px solid #eee;
+}
+
+.cart-table img {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+
+}
+
+.cart-table input {
+    width: 60px;
+    text-align: center;
+}
+.product-cell {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.remove-btn {
+    background: #eb6d6d;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+.remove-btn:hover {
+    background: #ffffff;
+    color: #eb6d6d;
+}
+.table-wrapper {
+    max-height: 500px;
+    overflow-y: auto;
+    overflow-x: auto;
+}
+
+.table-wrapper table {
+    width: 100%;
+    border-collapse: collapse;
+}
+.cart-table thead th {
+    position:sticky;
+    top: 0;
+    background: #f5f5f5;
+    z-index: 10;
+}
+.cart-summary {
+margin: 80px;
+display: flex;
+justify-content: flex-end;
+gap: 20px;
+}
+.cart-status{
+    text-align: center;
+    padding: 60px 20px;
+    font-size: 16px;
+    color: #555;
+}
+.qty-control{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+.qty-control button{
+    width: 26px;
+    height: 26px;
+    border: 1px solid #ddd;
+    background: #f5f5f5;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.qty-control button:hover{
+    background: var(--primary);
+    color: #fff;
+}
+.coupon-btn{
+    width: 350px;
+    max-width: 100%;
+    padding: 12px;
+    margin-top: 40px;
+    border: 2px solid var(--primary);
+    cursor: pointer;
+    border-radius: 8px;
+}
+.coupon-field{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+.coupon-field .coupon-btn{
+    flex: 1;
+    margin-top: 0;
+    cursor: text;
+}
+.coupon-field .coupon-btn:disabled{
+    background: #f5f5f5;
+    cursor: not-allowed;
+}
+.coupon-apply-btn{
+    margin-top: 0;
+    padding: 12px 18px;
+    border: none;
+    border-radius: 8px;
+    background: var(--primary);
+    color: #fff;
+    cursor: pointer;
+    white-space: nowrap;
+}
+.coupon-apply-btn:hover{
+    background: none;
+    color: var(--primary);
+    border: 2px solid var(--primary);
+}
+.coupon-apply-btn:disabled{
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+.coupon-applied-tag{
+    color: var(--primary);
+    font-weight: 600;
+    font-size: 14px;
+}
+.coupon-error{
+    color: #eb6d6d;
+    font-size: 13px;
+    margin-top: 8px;
+}
+.checkout-btn {
+    width: 350px;
+    max-width: 100%;
+    padding: 12px;
+    margin-top: 40px;
+    border: none;
+    cursor: pointer;
+    background: var(--primary);
+    color: white;
+    border-radius: 8px;
+}
+.checkout-btn:hover {
+    background: none;
+    color: var(--primary);
+    border: 2px solid var(--primary);
+}
+.product-cell-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.cart-item-color {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    color: var(--gray);
+}
+
+.cart-color-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    border: 1px solid var(--gray-light);
+    display: inline-block;
+}
+@media (max-width: 768px){
+    .cart-summary{
+        margin: 30px 20px;
+        justify-content: center;
+    }
+    .summary-cart{
+        width: 100%;
+    }
+    .checkout-btn{
+        width: 100%;
+    }
+}
+
+/* Below 600px, a data table (Product | Price | Qty | Total) stops being
+   usable — columns get squeezed to unreadable widths or force horizontal
+   scrolling, which is exactly the "uncomfortable to buy on your phone"
+   problem. Instead, each row becomes its own card: product on top, then
+   price/quantity/total stacked as labelled lines underneath. */
+@media (max-width: 600px) {
+    .table-wrapper {
+        overflow-x: visible;
+        max-height: none;
+    }
+    .cart-table thead {
+        display: none;
+    }
+    .cart-table,
+    .cart-table tbody,
+    .cart-table tr,
+    .cart-table td {
+        display: block;
+        width: 100%;
+    }
+    .cart-table tr {
+        position: relative;
+        border: 1px solid #eee;
+        border-radius: 12px;
+        padding: 14px 44px 12px 14px;
+        margin-bottom: 14px;
+        background: #fff;
+    }
+    .cart-table td {
+        border-bottom: none;
+        padding: 6px 0;
+        text-align: left;
+    }
+    .cart-table td.product-cell {
+        padding-bottom: 10px;
+        margin-bottom: 6px;
+        border-bottom: 1px dashed #eee;
+    }
+    /* Price / Quantity / Total rows: label on the left, value on the
+       right, using the data-label attribute added in Cart.jsx. */
+    .cart-table td[data-label] {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-size: 14px;
+    }
+    .cart-table td[data-label]::before {
+        content: attr(data-label);
+        font-weight: 600;
+        color: #888;
+        font-size: 12.5px;
+    }
+    .cart-table td.remove-cell {
+        position: absolute;
+        top: 10px;
+        right: 10px;
+        width: auto;
+        padding: 0;
+    }
+    .cart-table img {
+        width: 60px;
+        height: 60px;
+    }
+}

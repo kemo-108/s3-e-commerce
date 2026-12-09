@@ -1,0 +1,50 @@
+.return-table{
+    background:#fff;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 10px 35px rgba(0,0,0,.05);
+}
+
+.return-table-head{
+    display:grid;
+    grid-template-columns:
+    1fr
+    1.3fr
+    2.2fr
+    0.6fr
+    1fr
+    1fr
+    1.2fr;
+
+    padding:22px 30px;
+
+    font-weight:700;
+
+    color:var(--primary);
+
+    border-bottom:1px solid #f1f1f1;
+}
+
+.return-table-body{
+    display:flex;
+    flex-direction:column;
+}
+
+.return-empty{
+    padding:30px;
+    text-align:center;
+    color:#999;
+}
+
+@media(max-width:1200px){
+
+.return-table{
+overflow-x:auto;
+}
+
+.return-table-head,
+.return-row{
+min-width:1200px;
+}
+
+}
